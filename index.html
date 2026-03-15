@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f2f2f2;
+}
+
+header{
+background:#131921;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:8px;
+text-align:center;
+box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+button{
+background:#ff9900;
+border:none;
+padding:10px 15px;
+cursor:pointer;
+border-radius:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>My Online Store</h1>
+</header>
+
+<div class="products">
+
+<div class="card">
+<h3>Product 1</h3>
+<p>₹499</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<h3>Product 2</h3>
+<p>₹799</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<h3>Product 3</h3>
+<p>₹999</p>
+<button>Buy Now</button>
+</div>
+
+</div>
+
+</body>
+</html>
